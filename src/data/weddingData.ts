@@ -247,12 +247,12 @@ export const weddingDataByLang: Record<Lang, WeddingData> = {
         {
           id: "haldi",
           title: "Haldi",
-          dateLabel: "Mon, 15 February",
+          dateLabel: "Sun, 14 February",
           timeLabel: "9:30 am",
           venueName: "Vill. & Post Dumari Niwas, Sahjanwa, Gorakhpur - 27309",
           description: "Marigold showers, turmeric blessings, and warm morning cheer",
-          startISO: "2027-02-15T09:30:00+05:30",
-          endISO: "2027-02-15T12:00:00+05:30",
+          startISO: "2027-02-14T09:30:00+05:30",
+          endISO: "2027-02-14T12:00:00+05:30",
           ...SHARED_EVENTS_STYLE.haldi,
         },
         {
@@ -410,12 +410,12 @@ export const weddingDataByLang: Record<Lang, WeddingData> = {
         {
           id: "haldi",
           title: "हल्दी",
-          dateLabel: "सोमवार, १५ फ़रवरी",
+          dateLabel: "रविवार, १४ फ़रवरी",
           timeLabel: "प्रातः ०९:३० बजे",
           venueName: "ग्राम एवं पोस्ट डुमरी निवास, सहजनवा, गोरखपुर - २७३०९",
           description: "गेंदे की फूल वर्षा, हल्दी शगुन एवं प्रातः आनंद",
-          startISO: "2027-02-15T09:30:00+05:30",
-          endISO: "2027-02-15T12:00:00+05:30",
+          startISO: "2027-02-14T09:30:00+05:30",
+          endISO: "2027-02-14T12:00:00+05:30",
           ...SHARED_EVENTS_STYLE.haldi,
         },
         {
