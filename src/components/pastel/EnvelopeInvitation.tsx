@@ -247,14 +247,6 @@ export function EnvelopeInvitation() {
             </motion.div>
           </motion.div>
         </motion.div>
-
-        <motion.p
-          animate={{ opacity: [0.55, 1, 0.55] }}
-          transition={{ duration: 2.6, repeat: Infinity }}
-          className="mt-5 text-[11px] uppercase tracking-[0.14em] text-[#7a5c71]"
-        >
-          {opened ? envelopeCard.tapCloseHint : envelopeCard.tapOpenHint}
-        </motion.p>
       </div>
     </section>
   );
