@@ -1,0 +1,409 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-script: var(--font-great-vibes), cursive;
+  --font-editorial: var(--font-cormorant), Georgia, serif;
+  --font-ui: var(--font-dm-sans), system-ui, sans-serif;
+  --color-plum: #8b2262;
+  --color-plum-deep: #5a123f;
+  --color-lilac-base: #dfd5f0;
+  --color-lilac-soft: #f4eef9;
+  --color-pearl: #fcf9fd;
+  --color-gold: #c69f59;
+  --color-ink: #3c2235;
+}
+
+:root {
+  color-scheme: light;
+  background-color: #f3edf8;
+  color: #3c2235;
+  --active-script: var(--font-great-vibes), cursive;
+  --active-editorial: var(--font-cormorant), Georgia, serif;
+  --active-ui: var(--font-dm-sans), system-ui, sans-serif;
+}
+
+html[data-lang="hi"] {
+  --active-script: var(--font-rozha-one), "Tiro Devanagari Hindi", serif;
+  --active-editorial: var(--font-tiro-hindi), "Noto Sans Devanagari", serif;
+  --active-ui: var(--font-noto-devanagari), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #f3edf8;
+}
+
+body {
+  background-color: #f3edf8;
+  color: #3c2235;
+  font-family: var(--active-ui);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-active-script {
+  font-family: var(--active-script);
+}
+
+.font-active-editorial {
+  font-family: var(--active-editorial);
+}
+
+.font-active-ui {
+  font-family: var(--active-ui);
+}
+
+/* Soft embossed lavender-pearl silk paper backdrop */
+.silk-paper-bg {
+  background:
+    radial-gradient(ellipse at 20% 10%, rgba(255, 255, 255, 0.78) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 80%, rgba(220, 204, 240, 0.62) 0%, transparent 60%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(145, 110, 175, 0.025) 0px,
+      rgba(145, 110, 175, 0.025) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.09) 0px,
+      rgba(255, 255, 255, 0.09) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    linear-gradient(180deg, #f3edf9 0%, #efe6f6 48%, #f8f2fa 100%);
+}
+
+/* Shimmering satin light sweep */
+.silk-sheen {
+  background: linear-gradient(
+    115deg,
+    rgba(255, 255, 255, 0) 20%,
+    rgba(255, 255, 255, 0.45) 48%,
+    rgba(255, 255, 255, 0) 76%
+  );
+  background-size: 250% 100%;
+  animation: sheenGlide 6.5s ease-in-out infinite;
+}
+
+/* Golden shimmer text */
+.plum-gold-shimmer {
+  background: linear-gradient(
+    110deg,
+    #70184f 0%,
+    #a83276 32%,
+    #d499be 48%,
+    #8e2466 66%,
+    #631245 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: textShimmer 5.5s linear infinite;
+}
+
+.double-gold-card {
+  background: linear-gradient(165deg, #fffdff 0%, #faf3f9 60%, #f5eaf4 100%);
+  border: 1.5px solid #d5b47c;
+  box-shadow:
+    0 24px 64px rgba(90, 24, 65, 0.14),
+    0 4px 16px rgba(139, 34, 98, 0.08),
+    inset 0 0 0 5px rgba(255, 255, 255, 0.88),
+    inset 0 0 0 6px rgba(213, 180, 124, 0.58);
+}
+
+.plum-wax-seal {
+  background: radial-gradient(circle at 32% 28%, #d262a2 0%, #922366 48%, #5e1040 100%);
+  box-shadow:
+    0 10px 24px rgba(99, 17, 68, 0.36),
+    inset 0 2px 5px rgba(255, 210, 236, 0.48),
+    inset 0 -3px 8px rgba(55, 6, 36, 0.45);
+}
+
+.cta-shimmer-btn {
+  background: linear-gradient(100deg, #6e154c 0%, #a52e73 42%, #c9689f 52%, #8e2466 64%, #6e154c 100%);
+  background-size: 220% auto;
+  animation: textShimmer 4.5s linear infinite;
+}
+
+@keyframes sheenGlide {
+  0%,
+  100% {
+    background-position: 130% 0;
+  }
+  50% {
+    background-position: -30% 0;
+  }
+}
+
+@keyframes textShimmer {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 220% center;
+  }
+}
+
+@keyframes petalDrift {
+  0% {
+    transform: translate3d(0, -8vh, 0) rotate(0deg) rotateX(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.82;
+  }
+  50% {
+    transform: translate3d(var(--drift, 40px), 48vh, 0) rotate(160deg) rotateX(65deg);
+    opacity: 0.78;
+  }
+  88% {
+    opacity: 0.68;
+  }
+  100% {
+    transform: translate3d(calc(var(--drift, 40px) * -0.55), 108vh, 0) rotate(330deg) rotateX(130deg);
+    opacity: 0;
+  }
+}
+
+@keyframes sparkleTwinkle {
+  0%,
+  100% {
+    opacity: 0.18;
+    transform: scale(0.55) rotate(0deg);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.2) rotate(45deg);
+  }
+}
+
+@keyframes butterflyFlutter {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-8deg);
+  }
+  20% {
+    transform: translate3d(16px, -18px, 0) rotate(6deg);
+  }
+  45% {
+    transform: translate3d(34px, -6px, 0) rotate(-5deg);
+  }
+  70% {
+    transform: translate3d(14px, -24px, 0) rotate(8deg);
+  }
+}
+
+@keyframes wingBeat {
+  0%,
+  100% {
+    transform: scaleX(1);
+  }
+  50% {
+    transform: scaleX(0.22);
+  }
+}
+
+@keyframes jhumkaSway {
+  0%,
+  100% {
+    transform: rotate(-7deg);
+  }
+  50% {
+    transform: rotate(7deg);
+  }
+}
+
+@keyframes pearlBounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+@keyframes birdGlide {
+  0% {
+    transform: translate3d(-24px, 4px, 0) scale(0.92);
+    opacity: 0.6;
+  }
+  50% {
+    transform: translate3d(26px, -14px, 0) scale(1.08);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(-24px, 4px, 0) scale(0.92);
+    opacity: 0.6;
+  }
+}
+
+@keyframes slowRotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes heartBeat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  18% {
+    transform: scale(1.18);
+  }
+  32% {
+    transform: scale(0.96);
+  }
+  48% {
+    transform: scale(1.12);
+  }
+}
+
+@keyframes gentleFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes godRayPulse {
+  0%,
+  100% {
+    opacity: 0.22;
+    transform: rotate(-18deg) scaleX(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: rotate(-14deg) scaleX(1.08);
+  }
+}
+
+@keyframes confettiPop {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.4) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(var(--cx, 60px), var(--cy, -90px), 0) scale(1.15) rotate(260deg);
+    opacity: 0;
+  }
+}
+
+@keyframes pinRadar {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.75;
+  }
+  100% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+}
+
+@keyframes curtainBreeze {
+  0%,
+  100% {
+    transform: skewX(0deg);
+  }
+  50% {
+    transform: skewX(1.2deg);
+  }
+}
+
+@keyframes soundBar {
+  0%,
+  100% {
+    height: 25%;
+  }
+  50% {
+    height: 100%;
+  }
+}
+
+.animate-jhumka {
+  transform-origin: top center;
+  animation: jhumkaSway 3.1s ease-in-out infinite;
+}
+
+.animate-butterfly {
+  animation: butterflyFlutter 6.5s ease-in-out infinite;
+}
+
+.animate-wings {
+  transform-origin: center;
+  animation: wingBeat 0.34s ease-in-out infinite;
+}
+
+.animate-pearl-hint {
+  animation: pearlBounce 1.9s ease-in-out infinite;
+}
+
+.animate-bird {
+  animation: birdGlide 7.5s ease-in-out infinite;
+}
+
+.animate-slow-rotate {
+  animation: slowRotate 24s linear infinite;
+}
+
+.animate-heartbeat {
+  animation: heartBeat 2.2s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: gentleFloat 4.2s ease-in-out infinite;
+}
+
+.animate-godray {
+  animation: godRayPulse 6s ease-in-out infinite;
+}
+
+.animate-pin-radar {
+  animation: pinRadar 2.1s ease-out infinite;
+}
+
+.animate-curtain-breeze {
+  transform-origin: top center;
+  animation: curtainBreeze 4.8s ease-in-out infinite;
+}
+
+/* Soft lavender scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f3edf8;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #c69f59, #9b3370);
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-jhumka,
+  .animate-butterfly,
+  .animate-wings,
+  .animate-pearl-hint,
+  .animate-bird,
+  .animate-slow-rotate,
+  .animate-heartbeat,
+  .animate-float,
+  .animate-godray,
+  .animate-pin-radar,
+  .animate-curtain-breeze,
+  .silk-sheen,
+  .plum-gold-shimmer,
+  .cta-shimmer-btn {
+    animation: none !important;
+  }
+}
