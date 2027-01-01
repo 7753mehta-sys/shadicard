@@ -33,7 +33,7 @@ export function downloadEventICS(options?: {
     "PRODID:-//Pastel Royal Indian Wedding Invitation//EN",
     "CALSCALE:GREGORIAN",
     "BEGIN:VEVENT",
-    `UID:wedding-${start.getTime()}@anjali-bhanu-pratap-singh`,
+    `UID:wedding-${start.getTime()}@anjali-raj-bhanu-pratap-singh`,
     `DTSTAMP:${formatICSDate(new Date())}`,
     `DTSTART:${formatICSDate(start)}`,
     `DTEND:${formatICSDate(end)}`,
@@ -48,7 +48,7 @@ export function downloadEventICS(options?: {
   const url = URL.createObjectURL(blob);
   const anchor = document.createElement("a");
   anchor.href = url;
-  anchor.download = options?.filename ?? "anjali-bhanu-pratap-singh-wedding.ics";
+  anchor.download = options?.filename ?? "anjali-raj-bhanu-pratap-singh-wedding.ics";
   document.body.appendChild(anchor);
   anchor.click();
   anchor.remove();

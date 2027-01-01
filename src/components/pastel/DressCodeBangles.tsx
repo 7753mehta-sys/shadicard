@@ -6,10 +6,10 @@ import { useLanguage } from "@/context/LanguageContext";
 import { FloatingButterfly, SectionHeading, SparkleField } from "./PastelOrnaments";
 
 const BANGLES = [
-  { cx: 56, rx: 28, ry: 44, stroke: "#e5a3b8", width: 8 },
-  { cx: 82, rx: 28, ry: 46, stroke: "#f0c857", width: 8 },
-  { cx: 108, rx: 28, ry: 48, stroke: "#d9789d", width: 9 },
-  { cx: 134, rx: 28, ry: 46, stroke: "#e3b33a", width: 8 },
+  { cx: 56, rx: 28, ry: 44, stroke: "#69a88d", width: 8 },
+  { cx: 82, rx: 28, ry: 46, stroke: "#e5a3b8", width: 8 },
+  { cx: 108, rx: 28, ry: 48, stroke: "#2e7d5b", width: 9 },
+  { cx: 134, rx: 28, ry: 46, stroke: "#d9789d", width: 8 },
   { cx: 162, rx: 30, ry: 49, stroke: "#b82d68", width: 10 },
 ];
 

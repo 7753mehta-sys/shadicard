@@ -187,7 +187,7 @@ export const weddingDataByLang: Record<Lang, WeddingData> = {
       openInviteButton: "Our invitation",
     },
     couple: {
-      brideFirst: "Anjali",
+      brideFirst: "Anjali Raj",
       brideLast: "",
       brideRelation: "Daughter of",
       brideParents: "Seema Raj & Sunil Kumar Raj",
@@ -286,19 +286,19 @@ export const weddingDataByLang: Record<Lang, WeddingData> = {
       items: [
         {
           id: "m1",
-          caption: "Anjali & Bhanu Pratap Singh",
+          caption: "Anjali Raj & Bhanu Pratap Singh",
           subtitle: "",
           image: "/images/couple-2.jpg",
         },
         {
           id: "m2",
-          caption: "Anjali & Bhanu Pratap Singh",
+          caption: "Anjali Raj & Bhanu Pratap Singh",
           subtitle: "",
           image: "/images/couple-1.jpg",
         },
         {
           id: "m3",
-          caption: "Anjali & Bhanu Pratap Singh",
+          caption: "Anjali Raj & Bhanu Pratap Singh",
           subtitle: "",
           image: "/images/couple-3.jpg",
         },
@@ -311,11 +311,11 @@ export const weddingDataByLang: Record<Lang, WeddingData> = {
       rows: [
         {
           timeLabel: "Mehendi",
-          description: "Pink — Boys: Kurta • Girls: Any",
+          description: "Green — Boys: Kurta • Girls: Any",
         },
         {
           timeLabel: "Haldi",
-          description: "Yellow — Boys: Kurta • Girls: Any",
+          description: "Pink — Boys: Kurta • Girls: Any",
         },
       ],
     },
@@ -350,7 +350,7 @@ export const weddingDataByLang: Record<Lang, WeddingData> = {
       openInviteButton: "हमारा निमंत्रण",
     },
     couple: {
-      brideFirst: "अंजलि",
+      brideFirst: "अंजलि राज",
       brideLast: "",
       brideRelation: "सुपुत्री",
       brideParents: "श्रीमती सीमा राज एवं श्री सुनील कुमार राज",
@@ -449,19 +449,19 @@ export const weddingDataByLang: Record<Lang, WeddingData> = {
       items: [
         {
           id: "m1",
-          caption: "अंजलि व भानु प्रताप सिंह",
+          caption: "अंजलि राज व भानु प्रताप सिंह",
           subtitle: "",
           image: "/images/couple-2.jpg",
         },
         {
           id: "m2",
-          caption: "अंजलि व भानु प्रताप सिंह",
+          caption: "अंजलि राज व भानु प्रताप सिंह",
           subtitle: "",
           image: "/images/couple-1.jpg",
         },
         {
           id: "m3",
-          caption: "अंजलि व भानु प्रताप सिंह",
+          caption: "अंजलि राज व भानु प्रताप सिंह",
           subtitle: "",
           image: "/images/couple-3.jpg",
         },
@@ -474,11 +474,11 @@ export const weddingDataByLang: Record<Lang, WeddingData> = {
       rows: [
         {
           timeLabel: "मेहंदी",
-          description: "गुलाबी — लड़के: कुर्ता • लड़कियाँ: कोई भी परिधान",
+          description: "हरा — लड़के: कुर्ता • लड़कियाँ: कोई भी परिधान",
         },
         {
           timeLabel: "हल्दी",
-          description: "पीला — लड़के: कुर्ता • लड़कियाँ: कोई भी परिधान",
+          description: "गुलाबी — लड़के: कुर्ता • लड़कियाँ: कोई भी परिधान",
         },
       ],
     },

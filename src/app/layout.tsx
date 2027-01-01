@@ -54,7 +54,7 @@ const notoDevanagari = Noto_Sans_Devanagari({
 });
 
 export const metadata: Metadata = {
-  title: "Anjali & Bhanu Pratap Singh | Royal Wedding Invitation",
+  title: "Anjali Raj & Bhanu Pratap Singh | Royal Wedding Invitation",
   description:
     "A cinematic pastel-silk Indian wedding invitation in English and Hindi.",
 };
